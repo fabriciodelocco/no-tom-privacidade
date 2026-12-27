@@ -31,9 +31,9 @@
 está no tom, e tocar piano, teclado, guitarra, baixo ou bateria acompanhando a parte de cada instrumento.
 Esta política explica que dados o aplicativo usa, para onde eles vão e como você pode apagá-los.</p>
 
-<p><strong>Em resumo:</strong> o aplicativo não tem contas, anúncios, rastreamento nem
+<p><strong>Em resumo:</strong> o aplicativo não tem anúncios, rastreamento nem
 ferramentas de análise de terceiros. Ele só se comunica com o servidor de músicas configurado
-nele. As gravações que você faz ao cantar uma música ou numa aula vão para esse servidor, e não
+nele. O cadastro de quem canta é opcional: um nome basta. As gravações que você faz ao cantar uma música, num exercício ou numa aula vão para esse servidor, e não
 são vendidas nem compartilhadas com ninguém.</p>
 
 <h2>O servidor de músicas</h2>
@@ -52,23 +52,30 @@ Durante os testes, esse servidor é o computador do desenvolvedor do aplicativo.
     e fica guardada junto com a nota na pasta daquela música, no histórico de Análise.</li>
   <li><strong>Repertório de cantores:</strong> se você salvar uma gravação com um nome de
     cantor, a gravação e o nome que você digitou ficam guardados no servidor.</li>
-  <li><strong>Exercícios de canto:</strong> fora de uma aula, o som do microfone é analisado no
-    próprio aparelho e não é gravado nem enviado. Com um cantor escolhido, o seu progresso (a nota confortável,
-    o nível de cada exercício, as tentativas e o esforço que você informou) é enviado ao
-    servidor de músicas, para continuar de onde parou no computador. Sem cantor escolhido,
-    fica só no aparelho.</li>
+  <li><strong>Exercícios de canto:</strong> com um cantor escolhido, o seu progresso (a nota confortável,
+    o nível de cada exercício, as medidas de cada tentativa, nota por nota, e o esforço que você informou) é enviado ao
+    servidor de músicas, para continuar de onde parou no computador e para o relatório da semana. Se a opção "Guardar
+    as gravações das tentativas" estiver marcada, a gravação de cada tentativa vai junto (a opção vem
+    marcada: desmarque para não guardar o som). Os exercícios de um dia podem ser apagados, com as gravações, em
+    Aulas e relatórios. Sem cantor escolhido, nada é gravado nem enviado: o progresso fica só no aparelho.</li>
   <li><strong>Aula de canto:</strong> com um cantor escolhido, cada aula fica guardada no
     servidor de músicas: os exercícios feitos, as medidas de afinação e tempo, o esforço que
     você informou, se a aula parou por dor ou rouquidão, a música cantada e, se a opção "Guardar
     as gravações das tentativas" estiver marcada, a gravação de cada tentativa (a opção vem
     marcada: desmarque para não guardar o som). Uma aula pode ser apagada, com as gravações, em
     Aulas e relatórios. Sem cantor escolhido, a aula não é guardada no servidor.</li>
-  <li><strong>Cadastro de alunos:</strong> quem cuida do servidor pode anotar nele o nome, o
-    gênero, a data de nascimento, o e-mail de contato e observações de um aluno. Esses dados são
-    digitados no computador, não pelo aplicativo, e não saem dele.</li>
 </ul>
 <p>O microfone só é usado com a sua permissão, que pode ser retirada a qualquer momento nas
 configurações do Android.</p>
+
+<h2>Cadastro de quem canta</h2>
+<p>Para guardar gravações, exercícios e aulas em seu nome, você se cadastra em 👤 Quem canta. Só o
+nome é obrigatório. Se quiser, informe também o gênero, a idade ou a data de nascimento e um e-mail de
+contato: eles servem para o professor acompanhar o aluno, e só são guardados se você marcar que
+concorda (guardamos também quando concordou). Quem cuida do servidor pode preencher os mesmos dados,
+e observações, no computador. O cadastro fica no servidor de músicas.</p>
+<p>Cada cadastro tem um código. Com ele você volta aos seus dados em outro celular ou depois de
+reinstalar o aplicativo. Quem tiver o código também entra: não o passe para outras pessoas.</p>
 
 <h2>Nome da rede Wi-Fi</h2>
 <p>A tela de conexão lembra o último endereço do servidor que funcionou na rede de casa e o
@@ -98,7 +105,7 @@ saem do aparelho quando você desinstala o aplicativo.</p>
 
 <h2>O que o aplicativo não coleta</h2>
 <ul>
-  <li>Nome de conta, e-mail, telefone ou contatos do aparelho</li>
+  <li>Contas, telefone ou contatos do aparelho</li>
   <li>Localização</li>
   <li>Identificadores de publicidade ou do aparelho</li>
   <li>Dados de uso ou relatórios de falhas enviados a terceiros</li>
@@ -124,12 +131,15 @@ necessário para escrever o texto, sem nome, e-mail nem gravações:</p>
 Dentro da mesma rede Wi-Fi do servidor, numa casa ou escola, a conexão pode ser direta e sem
 criptografia.</p>
 
-<h2>Por quanto tempo os dados ficam guardados</h2>
-<p>As gravações ficam no servidor até serem apagadas. No aplicativo, a tela de Análise apaga
+<h2 id="apagar">Por quanto tempo os dados ficam guardados, e como apagar</h2>
+<p>As gravações e o cadastro ficam no servidor até serem apagadas. No aplicativo, a tela de Análise apaga
 a última gravação, e em Aulas e relatórios
 cada aula pode ser apagada. Para apagar todas as suas gravações, aulas, relatórios, nomes de
 cantor e o cadastro de aluno, escreva para o
 contato abaixo: elas são apagadas em até 30 dias.</p>
+<p>O servidor faz todo dia uma cópia de segurança dos cadastros, das aulas, dos exercícios e das
+gravações, em outro disco do mesmo computador. Ela não é enviada a ninguém. O que foi apagado sai
+também das cópias em até 49 dias.</p>
 
 <h2>Seus direitos (LGPD)</h2>
 <p>De acordo com a Lei Geral de Proteção de Dados (Lei nº 13.709/2018), você pode pedir para
@@ -138,7 +148,9 @@ abaixo.</p>
 
 <h2>Crianças</h2>
 <p>O aplicativo não é dirigido a crianças menores de 13 anos. Numa aula, uma criança deve usá-lo
-com o professor ou um responsável, que decide se as gravações são feitas.</p>
+com o professor ou um responsável, que decide se as gravações são feitas. Os dados do cadastro de um
+menor de 18 anos só são aceitos pelo aplicativo quando quem o preenche marca que é o responsável ou
+tem a autorização dele.</p>
 
 <h2>Mudanças nesta política</h2>
 <p>Se esta política mudar, a nova versão será publicada neste endereço, com a data de vigor
